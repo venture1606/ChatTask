@@ -11,3 +11,153 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* General layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+.AppContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  min-height: 100vh;
+  border: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.Screen {
+  padding: 1rem;
+}
+
+/* Headings */
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+  color: #222;
+}
+
+/* Chat List */
+.ChatList {
+  padding: 0;
+  margin: 0;
+}
+
+.ChatListItem {
+  list-style: none;
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ChatListItem:hover {
+  background: #f0f4f8;
+}
+
+.ChatListItem strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.ChatListItem p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.ChatListItem span {
+  display: block;
+  text-align: right;
+  font-size: 0.75rem;
+  color: #999;
+}
+
+/* Messages */
+.Messages {
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Msg {
+  background: #f1f1f1;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 70%;
+}
+
+.Msg.Me {
+  background: #4a90e2;
+  color: white;
+  align-self: flex-end;
+}
+
+/* AI tools */
+.AiTools {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.AiTools button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #e6f0ff;
+  color: #0047b3;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.AiTools button:hover {
+  background: #cce0ff;
+}
+
+.AiOutput {
+  margin-top: 1rem;
+  padding: 10px;
+  background: #fafafa;
+  border-left: 4px solid #4a90e2;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Inputs and buttons */
+.InputText {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.Button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.Button:hover {
+  background: #357abd;
+}
+
+.Button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
